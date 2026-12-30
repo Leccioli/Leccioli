@@ -19,9 +19,9 @@ What I enjoy most is investigating: tracing a bug, testing hypotheses and findin
 
 ## Toolbox
 
-**Mobile:** Flutter, Dart, MVVM, DDD, BLoC/Cubit
-**Security:** OWASP Top 10, OWASP MASVS, secure storage, safe logging
-**Engineering:** REST APIs, Git, Azure DevOps, CI/CD, automated tests, Datadog, Crashlytics
+- **Mobile:** Flutter, Dart, MVVM, DDD, BLoC/Cubit
+- **Security:** OWASP Top 10, OWASP MASVS, secure storage, safe logging
+- **Engineering:** REST APIs, Git, Azure DevOps, CI/CD, automated tests, Datadog, Crashlytics
 
 ## Background
 
